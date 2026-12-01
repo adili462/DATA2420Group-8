@@ -73,7 +73,9 @@ def main():
     input_file=open("data.csv", "r")
     output_file=open("output.csv", "w")
 
-    output_file.write("ExamID,BMI\n")
+    output_file.write("Exam ID,BMI\n")
+
+    next(input_file) #skips header from input_file
 
     next(input_file) #skips header from input_file
 
@@ -91,7 +93,5 @@ def main():
 
     input_file.close()
     output_file.close()
-
-
 
 main()
